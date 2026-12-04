@@ -7,3 +7,8 @@ let para=document.getElementById('para');
 para.addEventListener("mouseenter",()=>{
   para.style.color="blue";
 })
+
+let login=document.getElementById('login');
+login.addEventListener('click',()=>{
+   alert("login featue created")
+})
