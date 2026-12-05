@@ -13,3 +13,9 @@ login.addEventListener('click',()=>{
    alert("login featue created")
 })
 
+let hed=document.getElementById('hed');
+let button2=document.getElementById('btn2');
+button2.addEventListener('click',()=>{
+     hed.textContent="GoodMorning";
+     
+})
