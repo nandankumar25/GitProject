@@ -19,3 +19,5 @@ button2.addEventListener('click',()=>{
      hed.textContent="GoodMorning";
      
 })
+
+console.log("pyment function successfully created");
